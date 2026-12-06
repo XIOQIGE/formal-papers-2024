@@ -56,6 +56,20 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    Six local statement or proof discrepancies in arXiv:2405.19523v1, see
+    README, Formalization Notes: each is witnessed by compiling Lean
+    erratum_* counterexamples on canonical point-process carriers and paired
+    with a sharp repaired theorem. The items are the thinned training
+    intensity factor at main.tex:364, the Theorem 1 prediction-error
+    argument order and universal quantification, the Theorem 2 a.s.
+    finiteness assumption and foldwise-minimum step, the Theorem 3
+    refinement direction with cell-measure and L^2 conditional-expectation
+    sum, the Corollary 1 log V_theta identity and p_k^{-1} divergence for
+    alpha > 0, and the Lemma 4 Geyer saturation Opitz-sum hypotheses
+    (integer s, u not in x).
+
 review:
   status: "agent-reviewed"
   notes: "Verified by the Lean 4 kernel under standard Lean axioms and allowlisted megatheorems."
