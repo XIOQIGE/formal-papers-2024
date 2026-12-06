@@ -55,8 +55,11 @@ fidelity:
     not_lemma1_uniform prove that no constant s and thresholds M0, N0 exist,
     using the explicit two-stage schedule of case2_counterexample_amplitudes
     (both overlaps at least 1/4 for every M >= 100000). Theorem 2
-    (main.tex:572-575), whose proof depends on Lemma 1, is omitted. See
-    README.md, Refuted Key Results and Formalization Notes.
+    (main.tex:572-575), whose proof depends on Lemma 1, is omitted. The
+    notes also record that the approximate projected matrix C'sub(alpha)
+    (main.tex:887-891) is not unitary, so Yoder-Low-Chuang fixed-point search
+    does not apply directly. See README.md, Refuted Key Results and
+    Formalization Notes.
 
 review:
   status: "agent-reviewed"
