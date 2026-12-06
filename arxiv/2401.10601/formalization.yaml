@@ -52,5 +52,23 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    Theorem 2 of arXiv:2401.10601 (Th:3, main.tex:201-203) is false as
+    stated: it claims a (1 - 1/e - eps)^2 expected approximation guarantee
+    for Algorithm 1, but theorem_3_refuted_algorithm1 and
+    theorem_3_refuted_algorithm1_any_factor construct valid
+    strictly-positive instances on which every output in the support and the
+    expectation fall below c * OPT for every c > 0, with
+    theorem_3_standing_hypotheses_nonvacuous witnessing the hypotheses;
+    orthant_incremental_greedy_no_constant_approx and
+    orthant_exact_no_constant_approx show the same failure for Orthant-Wise
+    Incremental Greedy and exact global optimization of Equations (5)-(8).
+    The notes also record that the aggregated influence is not jointly
+    (Fujishige) bisubmodular, witnessed by
+    not_isJointlyBisubmodular_aggregatedInfluence, and list minor textual
+    and accounting repairs. See README.md, Refuted Key Results and
+    Formalization Notes.
+
 review:
   status: "agent-reviewed"
