@@ -54,5 +54,22 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    The README's Formalization Notes record that the paper's Theorem 3
+    (complexity_thm) and Subsection 4.1 theorem omit the hypothesis q > 2
+    required by Lemma 2: at q = 2 the printed pointwise strict inequality
+    fails at n = 29 (witnesses algComplexityBound_lt_algMultCount_29_2 and
+    specialAlgComplexityBound_lt_specialAlgMultCount_29_2) and the printed
+    asymptotic bound fails (witnesses not_algMultCount_isBigO_q2 and
+    not_specialAlgMultCount_isBigO_q2), with the sharp repair under 1 <= n
+    and 2 < q proved in algMultCount_lt_algComplexityBound and
+    algMultCount_isBigO, and the true binary-field bound algMultCount_q2_le.
+    The notes also record the Lemma 2 q = 2 counterexample
+    combinatorial_sum_counterexample_q2 and the Remark 1 row-space versus
+    column-space convention caveat witnessed by
+    exists_invertible_diffBranchNumber_ne_linBranchNumber; see README.md,
+    Formalization Notes.
+
 review:
   status: "agent-reviewed"
