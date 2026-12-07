@@ -52,5 +52,21 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    The README's Formalization Notes record that all headline conclusions of
+    arXiv:2404.17478v1 hold while several intermediate displays carry sign,
+    prefactor, or typographical errors, each witnessed by a named Lean
+    counterexample and repaired: Eq. (4) prints +i/(2 hbar^2) where the
+    Magnus-Dyson matching requires -i/(2 hbar^2), witnessed by
+    magnusZ2_printed_sign_counterexample and repaired in
+    magnusZ2_eq_I_mul_dysonTermP_two, and Table I Row 6 Column 5 prints
+    K^2 - 4 L^4 instead of K^2 - 4 L^2, witnessed by
+    tableI_row6_col5_printed_counterexample and repaired in tableI_row6_col5.
+    The notes also record the omitted overall minus sign on the Gate term of
+    Eq. (45), the reversed integration order in Eq. (22), and the Appendix D
+    q_x typo 4 K^2 - L versus 4 K^2 - L^2, with named counterexamples and exact
+    repaired theorems; see README.md, Formalization Notes.
+
 review:
   status: "agent-reviewed"
