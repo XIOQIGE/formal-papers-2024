@@ -48,5 +48,20 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    README.md Refuted Key Results (line 62) records that Lemma 6
+    (main.tex:483-486) is false: on the 8-vertex, 9-arc acyclic graph
+    lemma6Counterexample, after j - 1 = 2 iterations of Algorithm 7 arc
+    (6,7) remains negative (-1 < 0) while every snake with that head has
+    length at most 2 < 3 = j, witnessed by refute_lemma6_j_times and
+    exists_counterexample_lemma6_j_times. Theorem 1 (main.tex:497-522) and
+    Theorem 2 (main.tex:555-568) iteration bounds are likewise refuted by
+    the snakesHardGraph and snakesSparseHardGraph families via
+    refute_theorem1_sqrt_bound, refute_theorem1_bigO_sqrt,
+    refute_theorem1_inductive_invariant, refute_theorem1_sparse, and
+    refute_theorem2_improved_snakes. The dependent Corollary 1 and Theorem 2
+    running-time claims are therefore not formalized.
+
 review:
   status: "agent-reviewed"
